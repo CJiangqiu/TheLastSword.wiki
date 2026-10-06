@@ -33,17 +33,33 @@ This piece starts at level 6. At level L, it adds 2L armor and toughness above i
 
 ## Obtaining
 
-Use a **Dragon Crystal Smithing Table** for these upgrades. Match the input item and its level, then add the listed template and material.
+<p><img src="recipes/dragon_crystal_smithing_armor_level_6_leggings.png" alt="Ancient Energy Core (level 0) + Dragon Crystal Leggings (level 5) + Extreme Life Support Device → Dragon War Leggings (level 6)" width="720"></p>
 
-| Input | Template | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Crystal Leggings](Item-Dragon-Crystal-Armor-Leggings) · level 5 | [Ancient Energy Core](Item-Ancient-Energy-Core) | [Extreme Life Support Device](Item-Extreme-Life-Support-Device) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 6 |
-| [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 6 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 7 |
-| [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 7 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 8 |
-| [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 8 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 9 |
-| [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 9 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 10 |
-| [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 10 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 11 |
-| [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 11 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Leggings](Item-Dragon-Armor-Leggings) · level 12 |
+[Ancient Energy Core](Item-Ancient-Energy-Core) (level 0) + [Dragon Crystal Leggings](Item-Dragon-Crystal-Armor-Leggings) (level 5) + [Extreme Life Support Device](Item-Extreme-Life-Support-Device) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 6)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_7_leggings.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Leggings (level 6) + Dragon Crystal → Dragon War Leggings (level 7)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 6) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 7)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_8_leggings.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Leggings (level 7) + Dragon Crystal → Dragon War Leggings (level 8)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 7) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 8)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_9_leggings.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Leggings (level 8) + Dragon Crystal → Dragon War Leggings (level 9)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 8) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 9)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_10_leggings.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Leggings (level 9) + Dragon Crystal → Dragon War Leggings (level 10)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 9) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 10)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_11_leggings.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Leggings (level 10) + Dragon Crystal → Dragon War Leggings (level 11)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 10) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 11)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_12_leggings.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Leggings (level 11) + Dragon Crystal → Dragon War Leggings (level 12)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 11) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Leggings](Item-Dragon-Armor-Leggings) (level 12)
 
 ---
 

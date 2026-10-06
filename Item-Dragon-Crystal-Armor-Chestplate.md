@@ -28,17 +28,29 @@ This piece starts at level 0. At levels 0–5, each level adds 1 armor, 1 armor 
 
 ## Obtaining
 
-At a **Smithing Table**, combine Netherite Chestplate with [Dragon Crystal](Item-Dragon-Crystal), using [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) in the template slot.
+<p><img src="recipes/dragon_crystal_chestplate_recipe.png" alt="Dragon Crystal Upgrade Template + Netherite Chestplate + Dragon Crystal → Dragon Crystal Chestplate" width="720"></p>
 
-Use a **Dragon Crystal Smithing Table** for these upgrades. Match the input item and its level, then add the listed template and material.
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) + Netherite Chestplate + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate)
 
-| Input | Template | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 0 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 1 |
-| [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 1 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 2 |
-| [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 2 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 3 |
-| [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 3 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 4 |
-| [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 4 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 5 |
+<p><img src="recipes/dragon_crystal_smithing_armor_level_1_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Crystal Chestplate (level 0) + Dragon Crystal → Dragon Crystal Chestplate (level 1)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 0) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 1)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_2_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Crystal Chestplate (level 1) + Dragon Crystal → Dragon Crystal Chestplate (level 2)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 1) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 2)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_3_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Crystal Chestplate (level 2) + Dragon Crystal → Dragon Crystal Chestplate (level 3)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 2) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 3)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_4_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Crystal Chestplate (level 3) + Dragon Crystal → Dragon Crystal Chestplate (level 4)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 3) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 4)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_5_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Crystal Chestplate (level 4) + Dragon Crystal → Dragon Crystal Chestplate (level 5)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 4) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 5)
 
 ---
 

@@ -29,17 +29,33 @@ At levels 6–12, the default extra melee damage is 200 × level. The sword can 
 
 ## Obtaining
 
-Use a **Dragon Crystal Smithing Table** for these upgrades. Match the input item and its level, then add the listed template and material.
+<p><img src="recipes/dragon_crystal_smithing_sword_level_6.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Crystal Sword (level 5) + Dragon Soul Lantern → Dragon Sword (level 6)" width="720"></p>
 
-| Input | Template | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Crystal Sword](Item-Dragon-Crystal-Sword) · level 5 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Soul Lantern](Item-Dragon-Soul-Lantern) | [Dragon Sword](Item-Dragon-Sword) · level 6 |
-| [Dragon Sword](Item-Dragon-Sword) · level 6 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | Dragon Egg | [Dragon Sword](Item-Dragon-Sword) · level 7 |
-| [Dragon Sword](Item-Dragon-Sword) · level 7 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | Dragon Egg | [Dragon Sword](Item-Dragon-Sword) · level 8 |
-| [Dragon Sword](Item-Dragon-Sword) · level 8 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | Dragon Egg | [Dragon Sword](Item-Dragon-Sword) · level 9 |
-| [Dragon Sword](Item-Dragon-Sword) · level 9 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | Dragon Egg | [Dragon Sword](Item-Dragon-Sword) · level 10 |
-| [Dragon Sword](Item-Dragon-Sword) · level 10 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | Dragon Egg | [Dragon Sword](Item-Dragon-Sword) · level 11 |
-| [Dragon Sword](Item-Dragon-Sword) · level 11 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | Dragon Egg | [Dragon Sword](Item-Dragon-Sword) · level 12 |
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Crystal Sword](Item-Dragon-Crystal-Sword) (level 5) + [Dragon Soul Lantern](Item-Dragon-Soul-Lantern) → [Dragon Sword](Item-Dragon-Sword) (level 6)
+
+<p><img src="recipes/dragon_crystal_smithing_sword_level_7.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 6) + Dragon Egg → Dragon Sword (level 7)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 6) + Dragon Egg → [Dragon Sword](Item-Dragon-Sword) (level 7)
+
+<p><img src="recipes/dragon_crystal_smithing_sword_level_8.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 7) + Dragon Egg → Dragon Sword (level 8)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 7) + Dragon Egg → [Dragon Sword](Item-Dragon-Sword) (level 8)
+
+<p><img src="recipes/dragon_crystal_smithing_sword_level_9.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 8) + Dragon Egg → Dragon Sword (level 9)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 8) + Dragon Egg → [Dragon Sword](Item-Dragon-Sword) (level 9)
+
+<p><img src="recipes/dragon_crystal_smithing_sword_level_10.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 9) + Dragon Egg → Dragon Sword (level 10)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 9) + Dragon Egg → [Dragon Sword](Item-Dragon-Sword) (level 10)
+
+<p><img src="recipes/dragon_crystal_smithing_sword_level_11.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 10) + Dragon Egg → Dragon Sword (level 11)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 10) + Dragon Egg → [Dragon Sword](Item-Dragon-Sword) (level 11)
+
+<p><img src="recipes/dragon_crystal_smithing_sword_level_12.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 11) + Dragon Egg → Dragon Sword (level 12)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 11) + Dragon Egg → [Dragon Sword](Item-Dragon-Sword) (level 12)
 
 ---
 

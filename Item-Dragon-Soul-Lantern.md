@@ -25,25 +25,13 @@ For soul collection, place the lantern on Obsidian or Crying Obsidian and kill a
 
 ## Obtaining
 
-**Crafting Table — output: 1.**
+<p><img src="recipes/dragon_soul_lantern_recipe.png" alt="4 × Obsidian, 4 × Dragon Crystal, 1 × Soul Lantern → 1 × Dragon Soul Lantern" width="720"></p>
 
-4 × Obsidian, 4 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Soul Lantern.
+4 × Obsidian, 4 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Soul Lantern → 1 × [Dragon Soul Lantern](Item-Dragon-Soul-Lantern)
 
-| Left | Middle | Right |
-| --- | --- | --- |
-| Obsidian | [Dragon Crystal](Item-Dragon-Crystal) | Obsidian |
-| [Dragon Crystal](Item-Dragon-Crystal) | Soul Lantern | [Dragon Crystal](Item-Dragon-Crystal) |
-| Obsidian | [Dragon Crystal](Item-Dragon-Crystal) | Obsidian |
+<p><img src="recipes/dragon_soul_lantern_recipe_1.png" alt="4 × Crying Obsidian, 4 × Dragon Crystal, 1 × Lantern → 1 × Dragon Soul Lantern" width="720"></p>
 
-**Crafting Table — output: 1.**
-
-4 × Crying Obsidian, 4 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Lantern.
-
-| Left | Middle | Right |
-| --- | --- | --- |
-| Crying Obsidian | [Dragon Crystal](Item-Dragon-Crystal) | Crying Obsidian |
-| [Dragon Crystal](Item-Dragon-Crystal) | Lantern | [Dragon Crystal](Item-Dragon-Crystal) |
-| Crying Obsidian | [Dragon Crystal](Item-Dragon-Crystal) | Crying Obsidian |
+4 × Crying Obsidian, 4 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Lantern → 1 × [Dragon Soul Lantern](Item-Dragon-Soul-Lantern)
 
 ---
 

@@ -38,11 +38,9 @@ These settings appear under `Block` → `Dragon Crystal Enchanting Table` in `co
 
 ## Obtaining
 
-Use a [Dragon Crystal Smithing Table](Block-Dragon-Crystal-Smithing-Table) with the following ingredients:
+<p><img src="recipes/dragon_crystal_enchanting_table.png" alt="Dragon Crystal Upgrade Template (level 0) + Enchanting Table (level 0) + Ancient Energy Core → Dragon Crystal Enchanting Table (level 0)" width="720"></p>
 
-| Template | Base | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template), level 0 | Enchanting Table, level 0 | [Ancient Energy Core](Item-Ancient-Energy-Core) | Dragon Crystal Enchanting Table |
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + Enchanting Table (level 0) + [Ancient Energy Core](Item-Ancient-Energy-Core) → [Dragon Crystal Enchanting Table](Block-Dragon-Crystal-Enchanting-Table) (level 0)
 
 ## Custom Fuels
 

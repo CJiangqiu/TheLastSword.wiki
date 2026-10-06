@@ -10,15 +10,9 @@ Place a filled stone in the Sword Wraith Summoning screen (Z), then right-click 
 
 ## Obtaining
 
-**Crafting Table — output: 1.**
+<p><img src="recipes/dragon_crystal_soul_stone_recipe.png" alt="4 × Lapis Lazuli, 4 × Dragon Crystal, 1 × Crying Obsidian → 1 × Dragon Crystal Soul Stone" width="720"></p>
 
-4 × Lapis Lazuli, 4 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Crying Obsidian.
-
-| Left | Middle | Right |
-| --- | --- | --- |
-| Lapis Lazuli | [Dragon Crystal](Item-Dragon-Crystal) | Lapis Lazuli |
-| [Dragon Crystal](Item-Dragon-Crystal) | Crying Obsidian | [Dragon Crystal](Item-Dragon-Crystal) |
-| Lapis Lazuli | [Dragon Crystal](Item-Dragon-Crystal) | Lapis Lazuli |
+4 × Lapis Lazuli, 4 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Crying Obsidian → 1 × [Dragon Crystal Soul Stone](Item-Dragon-Crystal-Soul-Stone)
 
 ---
 

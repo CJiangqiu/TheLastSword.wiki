@@ -14,15 +14,9 @@ Right-click inside a village to call a Dragon Cult raid. One horn is consumed wh
 
 - Dropped by Dragon Cult Priest (50% base chance, +1 percentage point per Looting level).
 
-**Crafting Table — output: 1.**
+<p><img src="recipes/dragon_cult_horn_recipe.png" alt="1 × Dragon Crystal, 1 × Goat Horn, 2 × Leather → 1 × Dragon Cult Horn" width="720"></p>
 
-1 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Goat Horn, 2 × Leather.
-
-| Left | Middle | Right |
-| --- | --- | --- |
-| [Dragon Crystal](Item-Dragon-Crystal) | — | — |
-| — | Goat Horn | Leather |
-| — | Leather | — |
+1 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Goat Horn, 2 × Leather → 1 × [Dragon Cult Horn](Item-Dragon-Cult-Horn)
 
 ---
 

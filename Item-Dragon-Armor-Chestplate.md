@@ -35,17 +35,33 @@ The chestplate also grants flight on its own.
 
 ## Obtaining
 
-Use a **Dragon Crystal Smithing Table** for these upgrades. Match the input item and its level, then add the listed template and material.
+<p><img src="recipes/dragon_crystal_smithing_armor_level_6_chestplate.png" alt="Ancient Energy Core (level 0) + Dragon Crystal Chestplate (level 5) + Wings That Cover The World → Dragon War Chestplate (level 6)" width="720"></p>
 
-| Input | Template | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) · level 5 | [Ancient Energy Core](Item-Ancient-Energy-Core) | [Wings That Cover The World](Item-Wings-That-Cover-The-World) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 6 |
-| [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 6 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 7 |
-| [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 7 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 8 |
-| [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 8 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 9 |
-| [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 9 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 10 |
-| [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 10 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 11 |
-| [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 11 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) · level 12 |
+[Ancient Energy Core](Item-Ancient-Energy-Core) (level 0) + [Dragon Crystal Chestplate](Item-Dragon-Crystal-Armor-Chestplate) (level 5) + [Wings That Cover The World](Item-Wings-That-Cover-The-World) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 6)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_7_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Chestplate (level 6) + Dragon Crystal → Dragon War Chestplate (level 7)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 6) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 7)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_8_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Chestplate (level 7) + Dragon Crystal → Dragon War Chestplate (level 8)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 7) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 8)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_9_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Chestplate (level 8) + Dragon Crystal → Dragon War Chestplate (level 9)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 8) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 9)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_10_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Chestplate (level 9) + Dragon Crystal → Dragon War Chestplate (level 10)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 9) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 10)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_11_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Chestplate (level 10) + Dragon Crystal → Dragon War Chestplate (level 11)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 10) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 11)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_12_chestplate.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Chestplate (level 11) + Dragon Crystal → Dragon War Chestplate (level 12)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 11) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Chestplate](Item-Dragon-Armor-Chestplate) (level 12)
 
 ---
 

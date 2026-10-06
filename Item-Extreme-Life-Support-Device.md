@@ -27,15 +27,9 @@ Charge it with FE equipment or a Disposable Energy Battery. The armor toughness 
 
 - Granted on your first Dragon Cult raid victory.
 
-**Crafting Table — output: 1.**
+<p><img src="recipes/extreme_life_support_device_recipe.png" alt="7 × Block of Iron, 1 × Block of Redstone, 1 × Block of Emerald → 1 × Extreme Life Support Device" width="720"></p>
 
-6 × Iron Block, 1 × Redstone Block, 1 × Iron Block, 1 × Emerald Block.
-
-| Left | Middle | Right |
-| --- | --- | --- |
-| Iron Block | Iron Block | Iron Block |
-| Redstone Block | Iron Block | Emerald Block |
-| Iron Block | Iron Block | Iron Block |
+7 × Block of Iron, 1 × Block of Redstone, 1 × Block of Emerald → 1 × [Extreme Life Support Device](Item-Extreme-Life-Support-Device)
 
 ---
 

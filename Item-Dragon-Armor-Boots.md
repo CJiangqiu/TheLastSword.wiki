@@ -33,17 +33,33 @@ This piece starts at level 6. At level L, it adds 2L armor and toughness above i
 
 ## Obtaining
 
-Use a **Dragon Crystal Smithing Table** for these upgrades. Match the input item and its level, then add the listed template and material.
+<p><img src="recipes/dragon_crystal_smithing_armor_level_6_boots.png" alt="Ancient Energy Core (level 0) + Dragon Crystal Boots (level 5) + Dimension Explorer → Dragon War Boots (level 6)" width="720"></p>
 
-| Input | Template | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Crystal Boots](Item-Dragon-Crystal-Armor-Boots) · level 5 | [Ancient Energy Core](Item-Ancient-Energy-Core) | [Dimension Explorer](Item-Dimension-Explorer) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 6 |
-| [Dragon War Boots](Item-Dragon-Armor-Boots) · level 6 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 7 |
-| [Dragon War Boots](Item-Dragon-Armor-Boots) · level 7 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 8 |
-| [Dragon War Boots](Item-Dragon-Armor-Boots) · level 8 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 9 |
-| [Dragon War Boots](Item-Dragon-Armor-Boots) · level 9 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 10 |
-| [Dragon War Boots](Item-Dragon-Armor-Boots) · level 10 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 11 |
-| [Dragon War Boots](Item-Dragon-Armor-Boots) · level 11 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon War Boots](Item-Dragon-Armor-Boots) · level 12 |
+[Ancient Energy Core](Item-Ancient-Energy-Core) (level 0) + [Dragon Crystal Boots](Item-Dragon-Crystal-Armor-Boots) (level 5) + [Dimension Explorer](Item-Dimension-Explorer) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 6)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_7_boots.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Boots (level 6) + Dragon Crystal → Dragon War Boots (level 7)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Boots](Item-Dragon-Armor-Boots) (level 6) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 7)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_8_boots.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Boots (level 7) + Dragon Crystal → Dragon War Boots (level 8)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Boots](Item-Dragon-Armor-Boots) (level 7) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 8)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_9_boots.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Boots (level 8) + Dragon Crystal → Dragon War Boots (level 9)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Boots](Item-Dragon-Armor-Boots) (level 8) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 9)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_10_boots.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Boots (level 9) + Dragon Crystal → Dragon War Boots (level 10)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Boots](Item-Dragon-Armor-Boots) (level 9) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 10)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_11_boots.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Boots (level 10) + Dragon Crystal → Dragon War Boots (level 11)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Boots](Item-Dragon-Armor-Boots) (level 10) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 11)
+
+<p><img src="recipes/dragon_crystal_smithing_armor_level_12_boots.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon War Boots (level 11) + Dragon Crystal → Dragon War Boots (level 12)" width="720"></p>
+
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon War Boots](Item-Dragon-Armor-Boots) (level 11) + [Dragon Crystal](Item-Dragon-Crystal) → [Dragon War Boots](Item-Dragon-Armor-Boots) (level 12)
 
 ---
 

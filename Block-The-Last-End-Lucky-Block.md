@@ -8,13 +8,9 @@ Mining it with Silk Touch drops the block and preserves its Luck value. Without 
 
 ## Obtaining
 
-Craft one using four Obsidian, four Dragon Eggs, and one Lucky Block.
+<p><img src="recipes/the_last_end_lucky_block_recipe.png" alt="4 × Obsidian, 4 × Dragon Egg, 1 × Lucky Block → 1 × Last End Lucky Block" width="720"></p>
 
-| Left | Middle | Right |
-| --- | --- | --- |
-| Obsidian | Dragon Egg | Obsidian |
-| Dragon Egg | Lucky Block | Dragon Egg |
-| Obsidian | Dragon Egg | Obsidian |
+4 × Obsidian, 4 × Dragon Egg, 1 × Lucky Block → 1 × [Last End Lucky Block](Block-The-Last-End-Lucky-Block)
 
 ---
 

@@ -34,11 +34,9 @@ Carrying the sword grants flight and protection against fire, freezing, and harm
 
 ## Obtaining
 
-Use a **Dragon Crystal Smithing Table** for these upgrades. Match the input item and its level, then add the listed template and material.
+<p><img src="recipes/dragon_crystal_smithing_sword_level_13.png" alt="Dragon Crystal Upgrade Template (level 0) + Dragon Sword (level 12) + The Giver&#x27;s Pain → The Last Sword (level 13)" width="720"></p>
 
-| Input | Template | Addition | Output |
-| --- | --- | --- | --- |
-| [Dragon Sword](Item-Dragon-Sword) · level 12 | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [The Giver's Pain](Item-The-Givers-Pain) | [The Last Sword](Item-The-Last-Sword) · level 13 |
+[Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Dragon Sword](Item-Dragon-Sword) (level 12) + [The Giver's Pain](Item-The-Givers-Pain) → [The Last Sword](Item-The-Last-Sword) (level 13)
 
 ---
 

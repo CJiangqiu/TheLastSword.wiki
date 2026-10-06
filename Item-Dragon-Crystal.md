@@ -22,7 +22,9 @@ A crafting and upgrade material for Dragon Crystal equipment, soul tools, and sm
 - Dropped by Lost Wraith.
 - Dropped by The Past Shadow of the Queen.
 
-Craft 8 from Dragon Egg.
+<p><img src="recipes/dragon_crystal_recipe.png" alt="1 × Dragon Egg → 8 × Dragon Crystal" width="720"></p>
+
+1 × Dragon Egg → 8 × [Dragon Crystal](Item-Dragon-Crystal)
 
 ---
 

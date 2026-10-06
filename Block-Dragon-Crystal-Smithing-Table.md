@@ -16,13 +16,9 @@ See the individual [item pages](Items) for upgrade ingredients and level require
 
 ## Obtaining
 
-Craft one table using four [Dragon Crystals](Item-Dragon-Crystal), four Diamonds, and one Smithing Table.
+<p><img src="recipes/dragon_crystal_smithing_table_recipe.png" alt="4 × Dragon Crystal, 4 × Diamond, 1 × Smithing Table → 1 × Dragon Crystal Smithing Table" width="720"></p>
 
-| Left | Middle | Right |
-| --- | --- | --- |
-| Dragon Crystal | Diamond | Dragon Crystal |
-| Diamond | Smithing Table | Diamond |
-| Dragon Crystal | Diamond | Dragon Crystal |
+4 × [Dragon Crystal](Item-Dragon-Crystal), 4 × Diamond, 1 × Smithing Table → 1 × [Dragon Crystal Smithing Table](Block-Dragon-Crystal-Smithing-Table)
 
 ## Custom Recipes
 

@@ -15,25 +15,13 @@ Place it in the template slot of a Smithing Table to transform Netherite equipme
 - Can be found in chests at the End Resting Place in the End.
 - Dropped by The Past Shadow of the Queen.
 
-**Crafting Table — output: 2.**
+<p><img src="recipes/dragon_crystal_upgrade_template_copy_recipe.png" alt="7 × Dragon Crystal, 1 × Dragon Crystal Upgrade Template, 1 × End Crystal → 2 × Dragon Crystal Upgrade Template" width="720"></p>
 
-7 × [Dragon Crystal](Item-Dragon-Crystal), 1 × [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template), 1 × End Crystal.
+7 × [Dragon Crystal](Item-Dragon-Crystal), 1 × [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template), 1 × End Crystal → 2 × [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template)
 
-| Left | Middle | Right |
-| --- | --- | --- |
-| [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) | [Dragon Crystal](Item-Dragon-Crystal) |
-| [Dragon Crystal](Item-Dragon-Crystal) | End Crystal | [Dragon Crystal](Item-Dragon-Crystal) |
-| [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal](Item-Dragon-Crystal) |
+<p><img src="recipes/dragon_crystal_upgrade_template_recipe.png" alt="7 × Dragon Crystal, 1 × Netherite Upgrade Smithing Template, 1 × End Crystal → 1 × Dragon Crystal Upgrade Template" width="720"></p>
 
-**Crafting Table — output: 1.**
-
-7 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Netherite Upgrade Smithing Template, 1 × End Crystal.
-
-| Left | Middle | Right |
-| --- | --- | --- |
-| [Dragon Crystal](Item-Dragon-Crystal) | Netherite Upgrade Smithing Template | [Dragon Crystal](Item-Dragon-Crystal) |
-| [Dragon Crystal](Item-Dragon-Crystal) | End Crystal | [Dragon Crystal](Item-Dragon-Crystal) |
-| [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal](Item-Dragon-Crystal) | [Dragon Crystal](Item-Dragon-Crystal) |
+7 × [Dragon Crystal](Item-Dragon-Crystal), 1 × Netherite Upgrade Smithing Template, 1 × End Crystal → 1 × [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template)
 
 ---
 
