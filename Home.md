@@ -20,6 +20,14 @@
     <td width="680"><h2><a href="Entities">Entities</a></h2></td>
   </tr>
   <tr>
+    <td align="center" width="96"><a href="Buffs"><img src="the_last_sword__void_enchanting.png" alt="Void Enchanting" width="64" height="64"></a></td>
+    <td width="680"><h2><a href="Buffs">Buffs</a></h2></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><a href="Structures"><img src="minecraft__ender_eye.png" alt="Eye of Ender" width="64" height="64"></a></td>
+    <td width="680"><h2><a href="Structures">Structures</a></h2></td>
+  </tr>
+  <tr>
     <td align="center" width="96"><a href="Other"><img src="the_last_sword__mage_note_1.png" alt="Mage Note 1" width="64" height="64"></a></td>
     <td width="680"><h2><a href="Other">Other</a></h2></td>
   </tr>
