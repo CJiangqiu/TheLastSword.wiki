@@ -4,11 +4,11 @@
 
 ## Use
 
-Press Left Ctrl to cycle through Normal, Powerful Mining, and Summon modes.
+Press Left Ctrl to cycle through Normal Mode, Powerful Mining Mode, and Sword Wraith Summoning Mode.
 
 - **Normal:** right-click fires an End Crystal projectile. Melee attacks add Absolute Destruction damage.
 - **Powerful Mining:** right-click a block to preview the area, then right-click again to mine it. Left-click cancels the preview. The default radius is 3 blocks.
-- **Summon:** right-click summons or recalls the wraith selected in the Summon Wraith GUI (Z).
+- **Sword Wraith Summoning:** right-click summons or recalls the Sword Wraith selected in the Sword Wraith Summoning screen (Z).
 
 At level 13, melee attacks add 2,600 damage plus 13% of the target's maximum health. This bonus uses Absolute Destruction damage in Normal Mode and void damage in the other two modes.
 

@@ -4,7 +4,7 @@
 
 ## Use
 
-Available when Cataclysm is installed. Carry the medal in your inventory or equip it in a Curio slot to use its effects. Equipping it adds one Curio slot. It also acts as a soul stone bound to Ignis; place it in the Summon Wraith GUI (Z) and use a summoning item.
+Available when Cataclysm is installed. Carry the medal in your inventory or equip it in a Curio slot to use its effects. Equipping it adds one Curio slot. It also acts as a soul stone bound to Ignis; place it in the Sword Wraith Summoning screen (Z) and use a summoning item.
 
 Ignis's Battle Will:
 

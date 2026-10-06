@@ -6,7 +6,7 @@
 
 Keep an empty stone in your inventory while using an active Dragon Soul Lantern. Eligible creatures you kill within the lantern's range can be captured in the stone.
 
-Place a filled stone in the Summon Wraith GUI (Z), then right-click with a Dragon Soul Lantern or a sword in Summon Mode. The summoning item's level determines the wraith's bonuses. Creepers, Wardens, Withers, and Ender Dragons are excluded from soul capture by default.
+Place a filled stone in the Sword Wraith Summoning screen (Z), then right-click with a Dragon Soul Lantern or a sword in Sword Wraith Summoning Mode. The summoning item's level determines the Sword Wraith's bonuses. Creepers, Wardens, Withers, and Ender Dragons are excluded from soul capture by default.
 
 ## Obtaining
 

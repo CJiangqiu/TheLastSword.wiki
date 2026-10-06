@@ -4,7 +4,7 @@
 
 ## Use
 
-Press Left Ctrl to switch between Normal Mode and Summon Mode. In Normal Mode, right-click fires a projectile and melee attacks add Dragon Breath damage. In Summon Mode, right-click summons or recalls the wraith selected in the Summon Wraith GUI (Z).
+Press Left Ctrl to switch between Normal Mode and Sword Wraith Summoning Mode. In Normal Mode, right-click fires a projectile and melee attacks add Dragon Breath damage. In Sword Wraith Summoning Mode, right-click summons or recalls the Sword Wraith selected in the Sword Wraith Summoning screen (Z).
 
 At levels 6–12, the default extra melee damage is 200 × level. The sword can mine blocks in both modes.
 

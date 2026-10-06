@@ -4,7 +4,7 @@
 
 ## Use
 
-Right-click to summon or recall the wraith selected in the Summon Wraith GUI (Z). Shift + right-click a block to place the lantern.
+Right-click to summon or recall the Sword Wraith selected in the Sword Wraith Summoning screen (Z). Shift + right-click a block to place the lantern.
 
 For soul collection, place the lantern on Obsidian or Crying Obsidian and kill an eligible creature within 16 blocks while carrying an empty Dragon Crystal Soul Stone. Wearing the lantern in a Belt slot collects eligible kills within 8 blocks.
 
@@ -15,7 +15,7 @@ For soul collection, place the lantern on Obsidian or Crying Obsidian and kill a
 | Attribute | Value |
 | --- | --- |
 | Crafted level | 1 |
-| Wraith bonuses at level 1 | +100 maximum health, +5 attack damage |
+| Sword Wraith bonuses at level 1 | +100 maximum health, +5 attack damage |
 | Summoning cooldown | 60 seconds |
 | Curios slot | Belt |
 

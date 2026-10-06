@@ -1,6 +1,6 @@
-# THE LAST SWORD YOU NEVER FORGOT
+# The Last Sword You Never Forgot
 
-<p align="center"><img src="the_last_sword__the_last_sword_you_never_forgot.png" alt="THE LAST SWORD YOU NEVER FORGOT" width="96" height="96"></p>
+<p align="center"><img src="the_last_sword__the_last_sword_you_never_forgot.png" alt="The Last Sword You Never Forgot" width="96" height="96"></p>
 
 ## Use
 
