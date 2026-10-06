@@ -30,21 +30,81 @@ Right-click the Sword Soul Stone itself to choose his appearance.
 
 ## Behavior and Skills
 
-- **Swift Thrust:** dashes toward a distant target and strikes ahead; can follow with Cross Slash.
-- **Double Slash:** delivers two strikes, dealing physical damage followed by magic damage.
-- **Cross Slash:** charges, teleports near the target, and delivers two Absolute Destruction slashes.
-- **Block:** becomes immune to damage while blocking, deflects frontal projectiles, and strikes nearby enemies back.
-- **Moonlit Strike:** leaps and lands with an area attack that launches enemies upward.
-- **Void Enchanting:** applies Void Enchanting to himself; its level scales with his entity level.
-- **End of All Things:** becomes available at entity level 13 or above with at least 13 marks. Repeated area hits consume marks and remove positive effects. At the end, enemies above the configured health threshold are executed.
+He chooses his skills automatically in combat. The values below use the default configuration. Damage percentages scale with his current attack damage, including summoning bonuses.
 
-### Passives and Following
+### Passive Skills
 
-**Path to Ruin:** he accepts only Void Enchanting as a status effect and cannot be healed through normal healing.
+#### Path to Ruin
 
-**Sever All Things:** damaging skill hits build marks, except during End of All Things. Marks add damage equal to the target's maximum health multiplied by the current mark count as a percentage.
+He accepts only [Void Enchanting](Buff-Void-Enchanting) as a status effect and cannot be healed through normal healing. Other beneficial and harmful status effects cannot be applied to him.
 
-He responds to threats against his owner and attacks hostile monsters. Outside combat, he follows his owner and teleports back when more than 16 blocks away. Hold Shift over the Sword Soul Stone to read active skills, or Ctrl for passives.
+#### Sever All Things
+
+Each successful damaging skill hit grants **one End of All Things mark**. End of All Things itself consumes marks instead. Marks belong to the sword wraith and contribute bonus damage against any target he strikes with these skills.
+
+**Damage = skill base damage + target maximum health × current marks ÷ 100.**
+
+For example, five marks add 50 damage against a target with 1,000 maximum health. Each successful hit of a multi-hit skill can build another mark, increasing the bonus on later hits.
+
+At **entity level 13 or higher**, accumulating **at least 13 marks** unlocks End of All Things.
+
+### Active Skills
+
+#### Swift Thrust
+
+**Range:** 4 blocks ahead · **Damage:** 50% attack damage, physical · **Cooldown:** 10 seconds
+
+Dashes toward a distant target and finishes with a strike against enemies in front of him. If the target remains distant after the dash, he can follow with Cross Slash.
+
+#### Double Slash
+
+**Range:** 4 blocks ahead · **Damage:** 100% attack damage per hit · **Cooldown:** 5 seconds
+
+Delivers two slashes. The first deals physical damage; the second deals magic damage. Each successful hit gains a mark and receives the current Sever All Things damage bonus.
+
+#### Cross Slash
+
+**Range:** 6 blocks ahead · **Damage:** 150% attack damage per slash, [Absolute Destruction](Absolute-Destruction-Damage) · **Cooldown:** 10 seconds for normal activation
+
+Charges, teleports close to his target, and slashes twice. Each slash hits the main target and other enemies in front of him. Both slashes benefit from Sever All Things and gain marks on successful hits.
+
+#### Block
+
+**Range:** 5 blocks · **Damage:** 50% attack damage, physical · **Cooldown:** 10 seconds
+
+Becomes immune to damage while blocking, deflects projectiles arriving from the front, and delivers a counterattack that damages and knocks back nearby enemies.
+
+#### Moonlit Strike
+
+**Radius:** 6 blocks · **Damage:** 300% attack damage, physical · **Cooldown:** 10 seconds
+
+Leaps and lands with an area attack, damaging nearby enemies and launching them upward. Successful hits receive the Sever All Things bonus and build marks.
+
+#### Void Enchanting
+
+**Duration:** 30 seconds · **Cooldown:** 30 seconds
+
+Applies [Void Enchanting](Buff-Void-Enchanting) to himself during combat when the effect is absent. The effect level equals his entity level, with a minimum of level I. An entity-level-6 sword wraith therefore receives Void Enchanting VI.
+
+By default, each effect level adds Out of World damage equal to 20% of attack damage. Void Enchanting VI adds 120%.
+
+#### End of All Things
+
+**Requirement:** entity level 13 or higher and at least 13 marks · **Radius:** 32 blocks · **Active duration:** 13 seconds
+
+After the casting sequence, creates an area centered on the activation point. Once per second, enemies within it take [Absolute Destruction damage](Absolute-Destruction-Damage):
+
+**Damage per hit = 100% attack damage + target maximum health × current marks ÷ 100.**
+
+Each successful hit removes the target's positive status effects and consumes one mark. Marks are spent separately for each enemy hit, so striking several enemies drains them faster. The area continues dealing its base damage after the marks run out.
+
+At the end of the effect, enemies in the area whose remaining health is **above 50% of their maximum health** receive an execution strike. All remaining marks are then cleared. Another cast requires rebuilding at least 13 marks.
+
+### Following and Commands
+
+He responds to threats against his owner and attacks hostile monsters. Outside combat, he follows his owner and teleports back when more than 16 blocks away. Use the summoning item again to recall him.
+
+Hold **Shift** over the [Sword Soul Stone](Item-Sword-Soul-Stone) to read active skills, or **Ctrl** for passives. Skill damage, ranges, cooldowns, the enchantment duration, and the execution threshold can be adjusted in `config/TheLastSword-common.toml`.
 
 ## Drops
 
