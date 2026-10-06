@@ -7,7 +7,6 @@
 - [Present World Anchor and World Severance](Present-World-Anchor)
 - [Justified Defence](Justified-Defence)
 - [Dangerous Skills](Dangerous-Skills)
-- [Status Effects](Status-Effects)
 
 - [Sword Wraith Summoning](Sword-Wraith-Summoning)
 - [Equipment Levels and Modes](Levels-and-Modes)
