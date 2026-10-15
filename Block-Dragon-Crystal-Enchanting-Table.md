@@ -26,7 +26,7 @@ While storage has room, the table consumes one fuel item per tick and adds its g
 | Energy Receive Rate | 9,126 FE per receive operation; also limits internal generation |
 | Effective generation rate | Up to 9,126 FE per tick with the default receive limit and room in storage |
 | Energy Extract Rate | 4,096 FE per extraction operation |
-| Item Charge Rate | Up to 5,120 FE per tick offered to the charging item, subject to available energy and the item's capacity |
+| Item Charge Rate | Up to 8,192 FE per tick offered to the charging item, subject to available energy and the item's capacity |
 | Enchant Energy Cost | 10,240 FE per added enchantment level |
 | Remove XP Return | 10 experience points per removed enchantment level |
 

@@ -11,6 +11,7 @@
 - [Sword Wraith Summoning](Sword-Wraith-Summoning)
 - [Equipment Levels and Modes](Levels-and-Modes)
 - [Energy and Charging](Energy-and-Charging)
+- [ProjectE and Iron's Spells Compatibility](Mod-Compatibility)
 
 - [Dragon Cult Disguise](Dragon-Cult-Disguise)
 - [Ender Dragon Challenges](Ender-Dragon-Challenges)
