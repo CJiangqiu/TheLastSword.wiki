@@ -11,7 +11,7 @@
 - [Sword Wraith Summoning](Sword-Wraith-Summoning)
 - [Equipment Levels and Modes](Levels-and-Modes)
 - [Energy and Charging](Energy-and-Charging)
-- [ProjectE and Iron's Spells Compatibility](Mod-Compatibility)
+- <img src="the_last_sword__scroll_the_last_end.png" alt="" width="20" height="20"> [The Last End School Spells](The-Last-End-School-Spells)
 
 - [Dragon Cult Disguise](Dragon-Cult-Disguise)
 - [Ender Dragon Challenges](Ender-Dragon-Challenges)

@@ -16,6 +16,8 @@ Keep the engine in your inventory or a Curios slot to generate FE. Hold it and p
 | Generation | 1,024 FE/t while carried or equipped |
 | Charge transfer | Up to 8,192 FE/t to one item |
 
+With ProjectE installed, its default EMC value is 16,777,216. EMC value and stored FE are separate.
+
 ## Obtaining
 
 In a [Dragon Crystal Smithing Table](Block-Dragon-Crystal-Smithing-Table): [Dragon Crystal Upgrade Template](Item-Dragon-Crystal-Upgrade-Template) (level 0) + [Ancient Energy Core](Item-Ancient-Energy-Core) (level 0) + Beacon → Zero-Point Engine.

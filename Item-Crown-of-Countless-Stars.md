@@ -12,4 +12,4 @@ In a [Dragon Crystal Smithing Table](Block-Dragon-Crystal-Smithing-Table): [Drag
 
 ---
 
-[Home](Home) · [Items](Items) · [Mod Compatibility](Mod-Compatibility)
+[Home](Home) · [Items](Items)

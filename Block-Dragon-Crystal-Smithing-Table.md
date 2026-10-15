@@ -10,6 +10,8 @@ The table upgrades Dragon Crystal equipment and crafts the [Dragon Crystal Encha
 
 See the individual [item pages](Items) for upgrade ingredients and level requirements. With JEI installed, recipes can also be viewed in game.
 
+With ProjectE installed, five further recipes create the [Staff of Universal Transmutation](Item-Staff-of-Universal-Transmutation) and the four Primal Source armor pieces listed in [Items](Items). ProjectE calculates EMC for active Dragon Crystal Smithing recipes using their required item levels, including enabled config overrides.
+
 ## Lore
 
 > This is the object of a mortal blacksmith's dreams and desires.

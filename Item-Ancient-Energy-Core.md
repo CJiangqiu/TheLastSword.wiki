@@ -17,6 +17,8 @@ The core also serves as the template for upgrading level 5 Dragon Crystal armor 
 | Energy capacity | 4,194,304 FE |
 | Charge transfer per item | Up to 4,096 FE/tick |
 
+With ProjectE installed, its default EMC value is 4,194,304. EMC value and stored FE are separate.
+
 ## Lore
 
 > Legend says these devices were crafted by a lost civilization under the End's void, their exact construction remains undeciphered.

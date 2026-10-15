@@ -6,6 +6,8 @@
 
 Right-click to restore up to 102,400 FE to each compatible, non-full item in your inventory and Curios slots. One battery is consumed if at least one item receives energy.
 
+With ProjectE installed, its default EMC value is 102,400. EMC value and stored FE are separate.
+
 ## Lore
 
 > Convenient and eco-friendly!
