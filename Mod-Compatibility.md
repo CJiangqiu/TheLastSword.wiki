@@ -2,7 +2,7 @@
 
 [Home](Home) · [Other](Other)
 
-This page describes the optional content available in the 1.20.1 Forge version of The Last Sword 1.1.2. Its default numbers can be changed in the mod configuration.
+This page describes optional content in the 1.20.1 Forge version of The Last Sword. Its default numbers can be changed in the mod configuration.
 
 ## ProjectE
 
